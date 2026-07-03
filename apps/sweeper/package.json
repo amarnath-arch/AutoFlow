@@ -1,0 +1,16 @@
+{
+  "name": "sweeper",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "dependencies": {
+    "db": "*",
+    "kafkajs": "^2.2.4"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
